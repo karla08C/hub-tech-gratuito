@@ -15,3 +15,24 @@ Aqui estão três pilares essenciais para acelerar a sua jornada:
 ### 3. 🤝 Comunidade e Networking Estratégico
 * **Esteja onde as coisas acontecem:** Envolva-se ativamente em comunidades locais e meetups de tecnologia. 
 * **O poder das conexões:** O networking abre portas que um currículo enviado por um sistema automatizado muitas vezes não alcança. Trocar ideia com quem já está na área acelera o seu aprendizado e traz oportunidades reais.
+ # Conteúdos 
+
+
+> Conteúdos fundamentais sobre posicionamento profissional, construção de currículo, preparação para entrevistas e networking estratégico no mercado de tecnologia.
+
+---
+
+## 📺 Canais Recomendados (YouTube)
+* **[Alura / Hipsters Ponto Tech](https://youtube.com/@hipsterstech)** – Debates sobre o mercado de tecnologia, tendências de carreira e histórias reais de profissionais.
+* **[DIO (Digital Innovation One)](https://youtube.com/@DIO_MakeTheFuture)** – Lives e vídeos focados em empregabilidade, soft skills e como se preparar para processos seletivos.
+* **[Deva na Gringa](https://youtube.com/@devanagringa)** – Dicas de preparação para entrevistas técnicas, carreira internacional e organização de portfólio.
+
+---
+
+## 🌐 Plataformas & Links Úteis
+* **[Roadmap.sh](https://roadmap.sh/)** – Guias visuais e interativos que mostram os caminhos das principais carreiras de tecnologia (FullStack, Dados, Product Owner, etc.).
+* **[LinkedIn Learning](https://www.linkedin.com/learning/)** – Trilhas focadas em soft skills, comunicação assertiva e otimização de perfil profissional.
+* **[Tech Guide (Alura)](https://techguide.sh/)** – Mapeamento das habilidades mais exigidas pelo mercado em diferentes níveis de senioridade.
+
+---
+[⬅️ Voltar ao Início](../README.md)

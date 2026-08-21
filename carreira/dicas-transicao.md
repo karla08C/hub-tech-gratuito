@@ -1,4 +1,4 @@
-# 💼 Dicas de Carreira e Transição para Tech
+#  Dicas de Carreira e Transição para Tech
 
 Fazer a transição para a área de tecnologia exige estratégia, constância e, acima de tudo, conexão com pessoas. Mais do que aprender a programar, o segredo está em como você se posiciona no mercado. 
 
@@ -25,7 +25,6 @@ Aqui estão três pilares essenciais para acelerar a sua jornada:
 ## 📺 Canais Recomendados (YouTube)
 * **[Alura / Hipsters Ponto Tech](https://youtube.com/@hipsterstech)** – Debates sobre o mercado de tecnologia, tendências de carreira e histórias reais de profissionais.
 * **[DIO (Digital Innovation One)](https://youtube.com/@DIO_MakeTheFuture)** – Lives e vídeos focados em empregabilidade, soft skills e como se preparar para processos seletivos.
-* **[Deva na Gringa](https://youtube.com/@devanagringa)** – Dicas de preparação para entrevistas técnicas, carreira internacional e organização de portfólio.
 
 ---
 
@@ -33,6 +32,7 @@ Aqui estão três pilares essenciais para acelerar a sua jornada:
 * **[Roadmap.sh](https://roadmap.sh/)** – Guias visuais e interativos que mostram os caminhos das principais carreiras de tecnologia (FullStack, Dados, Product Owner, etc.).
 * **[LinkedIn Learning](https://www.linkedin.com/learning/)** – Trilhas focadas em soft skills, comunicação assertiva e otimização de perfil profissional.
 * **[Tech Guide (Alura)](https://techguide.sh/)** – Mapeamento das habilidades mais exigidas pelo mercado em diferentes níveis de senioridade.
+* **[Blog do Emprego (Gupy)] (https://www.gupy.io/blog-do-emprego/entrevista-de-emprego)** -Preparação para entrevista de emprego.
 
 ---
 [⬅️ Voltar ao Início](../README.md)

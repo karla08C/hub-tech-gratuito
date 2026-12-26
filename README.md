@@ -22,6 +22,15 @@ Se você está chegando agora ou fazendo transição de carreira, siga esta orde
 
 ---
 
+## Ferramentas Gratuitas em Destaque
+
+Ferramentas práticas e gratuitas para acelerar sua transição de carreira e preparação para processos seletivos:
+
+* **[Mapa Tech](https://disc-tech.vercel.app/):** Plataforma interativa de análise de perfil comportamental DISC voltada para tecnologia, com gráfico radar, exportação em PDF e plano de mentoria de 90 dias com IA para orientar sua transição de carreira em TI.
+* **[TalentHub](https://talent-hub-otimizador-curriculos-at.vercel.app):** Simulador de ATS e copiloto de carreira para testar a leitura do seu currículo em PDF, comparar aderência com vagas, gerar currículos no padrão STAR (Preview A4) e treinar entrevistas por voz.
+
+---
+
 ## Explore as Pastas do Repositório
 
 | Seção | O que você vai encontrar | Acessar |

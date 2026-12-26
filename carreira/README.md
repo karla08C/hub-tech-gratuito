@@ -57,6 +57,8 @@ Participar de hackathons e comunidades (como meetups locais, eventos de código 
 * **[DIO (Digital Innovation One)](https://youtube.com/@DIO_MakeTheFuture):** Lives e vídeos focados em empregabilidade, soft skills e como se preparar para processos seletivos.
 
 ### Plataformas & Links Úteis
+* **[Mapa Tech](https://disc-tech.vercel.app/):** Plataforma interativa de análise de perfil comportamental DISC para carreira em TI, com gráfico radar, exportação em PDF e mentoria de 90 dias com IA.
+* **[TalentHub](https://talent-hub-otimizador-curriculos-at.vercel.app):** Simulador ATS e copiloto de carreira para fazer raio-X técnico do currículo em PDF, analisar compatibilidade com vagas, montar currículo no padrão STAR e treinar entrevistas por voz.
 * **[Roadmap.sh](https://roadmap.sh/):** Guias visuais e interativos que mostram os caminhos das principais carreiras de tecnologia (FullStack, Dados, Product Owner, etc.).
 * **[LinkedIn Learning](https://www.linkedin.com/learning/):** Trilhas focadas em soft skills, comunicação assertiva e otimização de perfil profissional.
 * **[Tech Guide (Alura)](https://techguide.sh/):** Mapeamento das habilidades mais exigidas pelo mercado em diferentes níveis de senioridade.
